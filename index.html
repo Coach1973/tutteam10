@@ -131,6 +131,19 @@ section{position:relative}
 .letter{background:var(--card);border-bottom:1px solid var(--line)}
 .letter .wrap{display:grid;grid-template-columns:.85fr 1.35fr;gap:72px;align-items:start}
 .letter aside{position:sticky;top:110px}
+.mani{margin:34px 0 0;border-radius:20px;border:1px solid var(--line);background:#fff;box-shadow:0 20px 40px -28px rgba(59,29,74,.6);overflow:hidden}
+.mani-org{margin:0;padding:16px 22px 0;font-size:20px;font-weight:700;color:var(--violet);text-align:center}
+.mani-head{margin:14px 18px 0;padding:18px 20px;border-radius:16px;background:linear-gradient(135deg,var(--plum),var(--violet));color:#fff;text-align:center}
+.mani-head span{display:block;font-size:20px;letter-spacing:.12em;color:var(--dawn-2)}
+.mani-head b{display:block;font-size:26px;line-height:1.4;margin-top:4px;font-family:var(--serif)}
+.mani-lead{margin:20px 22px 8px;font-size:20px;font-weight:700;color:var(--plum)}
+.mani-list{list-style:none;margin:0;padding:0 18px}
+.mani-list li{display:flex;gap:14px;align-items:flex-start;padding:14px 12px;border-radius:14px;background:var(--mist);margin-bottom:10px}
+.mani-list i{flex:none;width:48px;height:48px;border-radius:12px;background:#fff;display:grid;place-items:center}
+.mani-list svg{width:26px;height:26px;fill:none;stroke:var(--violet);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.mani-list b{display:block;font-size:22px;color:var(--plum)}
+.mani-list span{display:block;font-size:20px;line-height:1.55;color:var(--ink-soft)}
+.mani-tag{margin:6px 22px 20px;text-align:right;font-family:var(--hand);font-size:24px;color:var(--violet)}
 .poster{margin:34px 0 0;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 40px -28px rgba(59,29,74,.6);aspect-ratio:688/556}
 .poster img{width:100%;height:100%;object-fit:cover}
 .poster figcaption,.notice figcaption{font-size:20px;color:var(--ink-soft);padding:12px 16px;background:#fff}
@@ -383,7 +396,7 @@ footer a:hover{border-color:#F6D99A}
       <a class="btn line" href="#vision">讀我們的參選理念</a>
     </div>
     </div>
-    <figure class="hero-art ph"><img data-slot="IMG-001" src="images/img-001.webp" alt="晨光從地平線升起，照亮南應大校園的天際線" width="1000" height="667" decoding="async"></figure>
+    <figure class="hero-art ph"><img data-slot="IMG-001" src="images/img-001-v2.webp" alt="晨光從地平線升起，照亮南應大校園的天際線" width="1000" height="667" decoding="async"></figure>
     </div>
     <div class="stats" id="stats">
       <div class="stat"><b data-n="29"><span class="sr">29</span><span class="stat-digit" aria-hidden="true" style="--end:22;--stat:0;--pos:0"><span class="reel"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span><span class="stat-digit" aria-hidden="true" style="--end:29;--stat:0;--pos:1"><span class="reel"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span></b><span>位理事候選人</span></div>
@@ -399,7 +412,17 @@ footer a:hover{border-color:#F6D99A}
     <aside>
       <p class="kicker">參選理念</p>
       <h2 id="vision-title" class="rise">致每一位<br>南應校友</h2>
-      <figure class="poster ph"><img src="images/poster-team.webp" alt="第十屆理監事參選團隊宣傳圖：深耕連結、交流共享、永續服務" width="688" height="556" loading="lazy" decoding="async"></figure>
+      <div class="mani" role="group" aria-label="服務宗旨">
+        <p class="mani-org">臺南市台南應用科技大學校友會</p>
+        <div class="mani-head"><span>承前啟後・匯聚南應力</span><b>請支持第十屆理監事參選團隊</b></div>
+        <p class="mani-lead">我們的服務宗旨</p>
+        <ul class="mani-list">
+          <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 15l6-6"/><path d="M11 6l1.5-1.5a4.2 4.2 0 0 1 6 6L17 12"/><path d="M13 18l-1.5 1.5a4.2 4.2 0 0 1-6-6L7 12"/></svg></i><div><b>深耕連結</b><span>築起母校與歷屆校友間的情感橋梁</span></div></li>
+          <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a8 7 0 0 1-8 7H8l-4 3 1-4.2A7 7 0 0 1 5 12a8 7 0 0 1 8-7h0a8 7 0 0 1 8 7z"/><path d="M9 12h.01M13 12h.01M17 12h.01"/></svg></i><div><b>交流共享</b><span>促進跨界對話、相互支持，實現共好成長</span></div></li>
+          <li><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21v-9"/><path d="M12 12C12 8 9 5.5 5 5.5 5 9.5 8 12 12 12z"/><path d="M12 14c0-3.5 2.5-6 7-6 0 3.5-2.5 6-7 6z"/></svg></i><div><b>永續服務</b><span>匯聚多元力量，注入校友會蓬勃新活力</span></div></li>
+        </ul>
+        <p class="mani-tag">串連校友情，共創新未來</p>
+      </div>
     </aside>
     <div class="prose">
       <p class="salute">親愛的校友，大家好：</p>
@@ -422,7 +445,7 @@ footer a:hover{border-color:#F6D99A}
     <p class="sub">不喊口號，只說做法。每一件事，都從校友真正用得到的地方開始。</p>
     <div class="pgrid">
       <article class="pcard">
-        <div class="pic ph"><img data-slot="IMG-002" src="images/img-002.webp" alt="聚光燈照亮校友的作品與故事" width="1000" height="1000" loading="lazy" decoding="async"></div>
+        <div class="pic ph"><img data-slot="IMG-002" src="images/img-002-v2.webp" alt="聚光燈照亮校友的作品與故事" width="1000" height="1000" loading="lazy" decoding="async"></div>
         <span class="num" aria-hidden="true">01</span>
         <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></div>
         <h3>讓校友的美好被看見</h3>
@@ -434,7 +457,7 @@ footer a:hover{border-color:#F6D99A}
         </ul>
       </article>
       <article class="pcard">
-        <div class="pic ph"><img data-slot="IMG-003" src="images/img-003.webp" alt="一條條金線把校友的店與事業串在一起" width="1000" height="1000" loading="lazy" decoding="async"></div>
+        <div class="pic ph"><img data-slot="IMG-003" src="images/img-003-v2.webp" alt="一條條金線把校友的店與事業串在一起" width="1000" height="1000" loading="lazy" decoding="async"></div>
         <span class="num" aria-hidden="true">02</span>
         <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15l6-6"/><path d="M11 6l1.5-1.5a4.2 4.2 0 0 1 6 6L17 12"/><path d="M13 18l-1.5 1.5a4.2 4.2 0 0 1-6-6L7 12"/></svg></div>
         <h3>串接事業與優質商務資源</h3>
@@ -446,7 +469,7 @@ footer a:hover{border-color:#F6D99A}
         </ul>
       </article>
       <article class="pcard">
-        <div class="pic ph"><img data-slot="IMG-004" src="images/img-004.webp" alt="AI 像一顆小星星，走進校友的工作與生活" width="1000" height="1000" loading="lazy" decoding="async"></div>
+        <div class="pic ph"><img data-slot="IMG-004" src="images/img-004-v2.webp" alt="AI 像一顆小星星，走進校友的工作與生活" width="1000" height="1000" loading="lazy" decoding="async"></div>
         <span class="num" aria-hidden="true">03</span>
         <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div>
         <h3>把 AI 帶進每位校友的生活</h3>
@@ -458,7 +481,7 @@ footer a:hover{border-color:#F6D99A}
         </ul>
       </article>
       <article class="pcard">
-        <div class="pic ph"><img data-slot="IMG-005" src="images/img-005.webp" alt="從書本裡長出的新芽，象徵母校培育人才" width="1000" height="1000" loading="lazy" decoding="async"></div>
+        <div class="pic ph"><img data-slot="IMG-005" src="images/img-005-v2.webp" alt="從書本裡長出的新芽，象徵母校培育人才" width="1000" height="1000" loading="lazy" decoding="async"></div>
         <span class="num" aria-hidden="true">04</span>
         <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20v-8"/><path d="M12 12c0-4 3-6 7-6 0 4-3 6-7 6z"/><path d="M12 14c0-3.2-2.4-5-5.6-5 0 3.2 2.4 5 5.6 5z"/><path d="M7 21h10"/></svg></div>
         <h3>讓母校吸引人才、培育人才</h3>
@@ -605,7 +628,7 @@ footer a:hover{border-color:#F6D99A}
       <p class="kicker">一起參與</p>
       <h2 id="join-title" class="rise">留下資料，和我們同行</h2>
       <p class="sub">想參加校友人物誌、商務交流、AI 課程，或想為母校出一份力？留下聯絡方式，團隊會和您聯繫。</p>
-      <figure class="join-art ph"><img data-slot="IMG-006" src="images/img-006.webp" alt="校友們圍著長桌交流，晨光灑在每個人身上" width="1000" height="667" loading="lazy" decoding="async"></figure>
+      <figure class="join-art ph"><img data-slot="IMG-006" src="images/img-006-v2.webp" alt="校友們圍著長桌交流，晨光灑在每個人身上" width="1000" height="667" loading="lazy" decoding="async"></figure>
       <div class="qrbox"><img src="images/qr.png" alt="本頁網址 QR Code" width="132" height="132"><p>掃描或分享這個 QR Code，<br>邀請同學一起認識參選團隊。</p></div>
     </div>
     <div>
