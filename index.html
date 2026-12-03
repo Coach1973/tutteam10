@@ -7,8 +7,8 @@
 <meta name="description" content="臺南市台南應用科技大學校友會第十屆理監事參選團隊：18 位校友候選人，四個承諾——讓校友被看見、串接商務資源、把 AI 帶進生活、讓母校培育更多人才。">
 <meta property="og:title" content="承前啟後・匯聚南應力｜第十屆理監事參選團隊">
 <meta property="og:description" content="18 位南應校友，四個承諾。請支持第十屆理監事參選團隊。">
-<meta property="og:image" content="https://event.bymyway.com/curated/tut-alumni-10/edm/edm-horizontal.jpg">
-<meta property="og:url" content="https://event.bymyway.com/curated/tut-alumni-10/">
+<meta property="og:image" content="https://event.bymyway.com/curated/tutteam10/edm/edm-horizontal-v2.jpg">
+<meta property="og:url" content="https://event.bymyway.com/curated/tutteam10/">
 <meta name="theme-color" content="#3B1D4A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -560,20 +560,20 @@ footer a:hover{border-color:#F6D99A}
     <p class="sub">直式適合 LINE 與限時動態，橫式適合臉書與簡報。兩張都有 QR Code，掃了就回到這一頁。</p>
     <div class="edm-imgs">
       <figure class="vfig">
-        <div class="ph v"><img src="edm/edm-vertical.jpg" alt="直式 EDM：承前啟後・匯聚南應力，第十屆理監事參選團隊 18 位候選人" width="1080" height="1920" loading="lazy" decoding="async"></div>
-        <figcaption><span>直式 1080×1920</span><a class="btn small primary" href="edm/edm-vertical.jpg" download="tut-alumni-10-edm-vertical.jpg">下載直式 EDM</a></figcaption>
+        <div class="ph v"><img src="edm/edm-vertical-v2.jpg" alt="直式 EDM：承前啟後・匯聚南應力，第十屆理監事參選團隊 18 位候選人" width="1080" height="1920" loading="lazy" decoding="async"></div>
+        <figcaption><span>直式 1080×1920</span><a class="btn small primary" href="edm/edm-vertical-v2.jpg" download="tutteam10-edm-vertical.jpg">下載直式 EDM</a></figcaption>
       </figure>
       <div class="edm-side">
         <figure>
-          <div class="ph h"><img src="edm/edm-horizontal.jpg" alt="橫式 EDM：承前啟後・匯聚南應力，第十屆理監事參選團隊 18 位候選人" width="1920" height="1080" loading="lazy" decoding="async"></div>
-          <figcaption><span>橫式 1920×1080</span><a class="btn small primary" href="edm/edm-horizontal.jpg" download="tut-alumni-10-edm-horizontal.jpg">下載橫式 EDM</a></figcaption>
+          <div class="ph h"><img src="edm/edm-horizontal-v2.jpg" alt="橫式 EDM：承前啟後・匯聚南應力，第十屆理監事參選團隊 18 位候選人" width="1920" height="1080" loading="lazy" decoding="async"></div>
+          <figcaption><span>橫式 1920×1080</span><a class="btn small primary" href="edm/edm-horizontal-v2.jpg" download="tutteam10-edm-horizontal.jpg">下載橫式 EDM</a></figcaption>
         </figure>
         <div class="share">
           <h3>一句話轉傳</h3>
           <p id="shareText">承前啟後・匯聚南應力！18 位南應校友組成第十屆理監事參選團隊，請支持我們，投下您關鍵的一票。</p>
           <div class="row">
             <button class="btn small ghost" id="shareBtn" type="button">複製文案與連結</button>
-            <a class="btn small ghost" href="edm/edm-email.html" download="tut-alumni-10-edm-email.html">下載電子報信件版</a>
+            <a class="btn small ghost" href="edm/edm-email.html" download="tutteam10-edm-email.html">下載電子報信件版</a>
             <span class="msg" id="shareMsg" role="status"></span>
           </div>
         </div>
@@ -589,7 +589,7 @@ footer a:hover{border-color:#F6D99A}
       <h2 id="join-title" class="rise">留下資料，和我們同行</h2>
       <p class="sub">想參加校友人物誌、商務交流、AI 課程，或想為母校出一份力？留下聯絡方式，團隊會和您聯繫。</p>
       <figure class="join-art ph"><img data-slot="IMG-006" src="images/img-006-v2.webp" alt="校友們圍著長桌交流，晨光灑在每個人身上" width="1000" height="667" loading="lazy" decoding="async"></figure>
-      <div class="qrbox"><img src="images/qr.png" alt="本頁網址 QR Code" width="132" height="132"><p>掃描或分享這個 QR Code，<br>邀請同學一起認識參選團隊。</p></div>
+      <div class="qrbox"><img src="images/qr-v2.png" alt="本頁網址 QR Code" width="132" height="132"><p>掃描或分享這個 QR Code，<br>邀請同學一起認識參選團隊。</p></div>
     </div>
     <div>
       <form class="reg" id="regForm" data-works-form="tut-alumni-10" novalidate>
@@ -1090,7 +1090,7 @@ footer a:hover{border-color:#F6D99A}
   document.querySelectorAll('#menu a').forEach(function(a){ a.addEventListener('click', function(){ top.classList.remove('open'); bg.setAttribute('aria-expanded','false'); }); });
 
   /* 分享 */
-  var URL = 'https://event.bymyway.com/curated/tut-alumni-10/';
+  var URL = 'https://event.bymyway.com/curated/tutteam10/';
   document.getElementById('shareBtn').addEventListener('click', function(){
     var txt = document.getElementById('shareText').textContent + '\n' + URL, msg = document.getElementById('shareMsg');
     if(navigator.share){ navigator.share({title:document.title, text:document.getElementById('shareText').textContent, url:URL}).catch(function(){}); return; }
