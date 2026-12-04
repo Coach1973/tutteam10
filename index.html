@@ -1048,6 +1048,8 @@ footer a:hover{border-color:#F6D99A}
   }
   document.addEventListener('click', function(e){ var t = e.target.closest('[data-k]'); if(t) show(t.getAttribute('data-k')); });
   function step(d){ show(keys[(cur + d + keys.length) % keys.length]); }
+  function openFromHash(){ var m = /^#bio-([a-z0-9]+)$/.exec(location.hash); if(m && INFO[m[1]]) show(m[1]); }
+  openFromHash(); window.addEventListener('hashchange', openFromHash);
   document.getElementById('dlgPrev').onclick = function(){ step(-1); };
   document.getElementById('dlgNext').onclick = function(){ step(1); };
   document.getElementById('dlgClose').onclick = document.getElementById('dlgX').onclick = function(){ dlg.close(); };
