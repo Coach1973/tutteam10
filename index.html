@@ -162,7 +162,7 @@ section{position:relative}
 /* ---------- 候選人 ---------- */
 .board .head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
 .board .count{font:700 22px/1.4 var(--sans);color:var(--ink-soft)}
-.grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:44px 22px;margin-top:48px}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px 22px;margin-top:48px}
 .person{text-align:center}
 .av{position:relative;display:block;width:100%;max-width:156px;aspect-ratio:1;margin:0 auto;border-radius:50%;background:#fff;padding:5px;border:0;
   box-shadow:0 0 0 1.5px var(--line),0 14px 26px -18px rgba(59,29,74,.6)}
@@ -174,6 +174,7 @@ button.av:hover{transform:translateY(-4px);box-shadow:0 0 0 2.5px var(--orchid),
 .supv .no{background:var(--violet)}
 .name{display:inline-block;margin-top:26px;font:700 24px/1.4 var(--serif);color:var(--ink);background:none;border:0;padding:4px 2px}
 button.name{cursor:pointer;color:var(--plum);text-decoration:underline;text-decoration-color:var(--orchid);text-decoration-thickness:2px;text-underline-offset:7px}
+.hl{display:block;margin-top:2px;font:400 20px/1.5 var(--sans);color:#5C4A63;min-height:3em}
 button.name:hover{color:var(--violet)}
 .hint{margin-top:24px;color:var(--ink-soft);font-size:20px;display:flex;align-items:center;gap:10px}
 .hint i{display:inline-block;width:34px;height:2px;background:var(--orchid)}
@@ -290,7 +291,7 @@ footer a:hover{border-color:#F6D99A}
 
 @media (max-width:1180px){
   .menu{gap:16px}
-  .grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+  .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 @media (max-width:1080px){
   .burger{display:inline-flex}
@@ -303,7 +304,7 @@ footer a:hover{border-color:#F6D99A}
   .letter .wrap,.vote .wrap,.join .wrap,.hero-grid{grid-template-columns:1fr}
   .hero-art{max-width:640px}
   .letter aside{position:static}
-  .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .edm-imgs{grid-template-columns:1fr}
   .edm-imgs figure.vfig{max-width:440px;width:100%;margin:0 auto}
   .dots{display:none}
@@ -323,7 +324,11 @@ footer a:hover{border-color:#F6D99A}
   .pcard .pic{position:relative;margin:-44px -42px 28px;aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid var(--line)}
 .pcard .pic img{width:100%;height:100%;object-fit:cover}
 .pcard .num{font-size:96px}
-  .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:38px 10px}
+  .grid{grid-template-columns:1fr;gap:26px}
+  .person{display:grid;grid-template-columns:108px minmax(0,1fr);gap:0 16px;align-items:center;text-align:left}
+  .person .av{grid-row:1/3;max-width:108px}
+  .person .name{margin-top:0;text-align:left;align-self:end;padding-left:0}
+  .person .hl{align-self:start;min-height:0}
   .name{font-size:22px;margin-top:22px}
   .supv .no b{display:none}
   .pillars{grid-template-columns:1fr}
@@ -486,21 +491,21 @@ footer a:hover{border-color:#F6D99A}
     </div>
     <p class="hint"><i aria-hidden="true"></i>點名字，看學經歷</p>
     <div class="grid">
-<div class="person has"><button class="av" type="button" data-k="d02" aria-label="看 陳佩君 的學經歷"><img src="images/d02.webp" alt="陳佩君" width="146" height="146" loading="lazy" decoding="async"><span class="no">2 號</span></button><button class="name" type="button" data-k="d02" aria-haspopup="dialog">陳佩君</button></div>
-<div class="person has"><button class="av" type="button" data-k="d03" aria-label="看 楊志芳 的學經歷"><img src="images/d03.webp" alt="楊志芳" width="146" height="146" loading="lazy" decoding="async"><span class="no">3 號</span></button><button class="name" type="button" data-k="d03" aria-haspopup="dialog">楊志芳</button></div>
-<div class="person has"><button class="av" type="button" data-k="d04" aria-label="看 彭韻錚 的學經歷"><img src="images/d04.webp" alt="彭韻錚" width="146" height="146" loading="lazy" decoding="async"><span class="no">4 號</span></button><button class="name" type="button" data-k="d04" aria-haspopup="dialog">彭韻錚</button></div>
-<div class="person has"><button class="av" type="button" data-k="d05" aria-label="看 吳泰良 的學經歷"><img src="images/d05.webp" alt="吳泰良" width="146" height="146" loading="lazy" decoding="async"><span class="no">5 號</span></button><button class="name" type="button" data-k="d05" aria-haspopup="dialog">吳泰良</button></div>
-<div class="person has"><button class="av" type="button" data-k="d07" aria-label="看 郭怡淳 的學經歷"><img src="images/d07.webp" alt="郭怡淳" width="146" height="146" loading="lazy" decoding="async"><span class="no">7 號</span></button><button class="name" type="button" data-k="d07" aria-haspopup="dialog">郭怡淳</button></div>
-<div class="person has"><button class="av" type="button" data-k="d08" aria-label="看 邱錦秀 的學經歷"><img src="images/d08.webp" alt="邱錦秀" width="146" height="146" loading="lazy" decoding="async"><span class="no">8 號</span></button><button class="name" type="button" data-k="d08" aria-haspopup="dialog">邱錦秀</button></div>
-<div class="person has"><button class="av" type="button" data-k="d09" aria-label="看 林泓丞 的學經歷"><img src="images/d09.webp" alt="林泓丞" width="146" height="146" loading="lazy" decoding="async"><span class="no">9 號</span></button><button class="name" type="button" data-k="d09" aria-haspopup="dialog">林泓丞</button></div>
-<div class="person has"><button class="av" type="button" data-k="d12" aria-label="看 孫熙閑 的學經歷"><img src="images/d12.webp" alt="孫熙閑" width="146" height="146" loading="lazy" decoding="async"><span class="no">12 號</span></button><button class="name" type="button" data-k="d12" aria-haspopup="dialog">孫熙閑</button></div>
-<div class="person has"><button class="av" type="button" data-k="d16" aria-label="看 陳孟珩 的學經歷"><img src="images/d16.webp" alt="陳孟珩" width="146" height="146" loading="lazy" decoding="async"><span class="no">16 號</span></button><button class="name" type="button" data-k="d16" aria-haspopup="dialog">陳孟珩</button></div>
-<div class="person has"><button class="av" type="button" data-k="d17" aria-label="看 曾智美 的學經歷"><img src="images/d17.webp" alt="曾智美" width="146" height="146" loading="lazy" decoding="async"><span class="no">17 號</span></button><button class="name" type="button" data-k="d17" aria-haspopup="dialog">曾智美</button></div>
-<div class="person has"><button class="av" type="button" data-k="d19" aria-label="看 林惠雯 的學經歷"><img src="images/d19.webp" alt="林惠雯" width="146" height="146" loading="lazy" decoding="async"><span class="no">19 號</span></button><button class="name" type="button" data-k="d19" aria-haspopup="dialog">林惠雯</button></div>
-<div class="person has"><button class="av" type="button" data-k="d20" aria-label="看 劉上維 的學經歷"><img src="images/d20.webp" alt="劉上維" width="146" height="146" loading="lazy" decoding="async"><span class="no">20 號</span></button><button class="name" type="button" data-k="d20" aria-haspopup="dialog">劉上維</button></div>
-<div class="person has"><button class="av" type="button" data-k="d22" aria-label="看 陳沛岺 的學經歷"><img src="images/d22.webp" alt="陳沛岺" width="146" height="146" loading="lazy" decoding="async"><span class="no">22 號</span></button><button class="name" type="button" data-k="d22" aria-haspopup="dialog">陳沛岺</button></div>
+<div class="person has"><button class="av" type="button" data-k="d02" aria-label="看 陳佩君 的學經歷"><img src="images/d02.webp" alt="陳佩君" width="146" height="146" loading="lazy" decoding="async"><span class="no">2 號</span></button><button class="name" type="button" data-k="d02" aria-haspopup="dialog">陳佩君</button><span class="hl">中華新媒體副秘書長<br>中華網紅協會副秘書長</span></div>
+<div class="person has"><button class="av" type="button" data-k="d03" aria-label="看 楊志芳 的學經歷"><img src="images/d03.webp" alt="楊志芳" width="146" height="146" loading="lazy" decoding="async"><span class="no">3 號</span></button><button class="name" type="button" data-k="d03" aria-haspopup="dialog">楊志芳</button><span class="hl">台南應用科技大學<br>應用英語系副教授</span></div>
+<div class="person has"><button class="av" type="button" data-k="d04" aria-label="看 彭韻錚 的學經歷"><img src="images/d04.webp" alt="彭韻錚" width="146" height="146" loading="lazy" decoding="async"><span class="no">4 號</span></button><button class="name" type="button" data-k="d04" aria-haspopup="dialog">彭韻錚</button><span class="hl">比特科技財務長<br>扶輪社公益網媒合主委</span></div>
+<div class="person has"><button class="av" type="button" data-k="d05" aria-label="看 吳泰良 的學經歷"><img src="images/d05.webp" alt="吳泰良" width="146" height="146" loading="lazy" decoding="async"><span class="no">5 號</span></button><button class="name" type="button" data-k="d05" aria-haspopup="dialog">吳泰良</button><span class="hl">南應大應英系助理教授<br>高雄速意翻譯社顧問</span></div>
+<div class="person has"><button class="av" type="button" data-k="d07" aria-label="看 郭怡淳 的學經歷"><img src="images/d07.webp" alt="郭怡淳" width="146" height="146" loading="lazy" decoding="async"><span class="no">7 號</span></button><button class="name" type="button" data-k="d07" aria-haspopup="dialog">郭怡淳</button><span class="hl">台南應用科技大學<br>流行音樂系專任講師</span></div>
+<div class="person has"><button class="av" type="button" data-k="d08" aria-label="看 邱錦秀 的學經歷"><img src="images/d08.webp" alt="邱錦秀" width="146" height="146" loading="lazy" decoding="async"><span class="no">8 號</span></button><button class="name" type="button" data-k="d08" aria-haspopup="dialog">邱錦秀</button><span class="hl">碳佐麻里餐飲集團<br>董事核心成員</span></div>
+<div class="person has"><button class="av" type="button" data-k="d09" aria-label="看 林泓丞 的學經歷"><img src="images/d09.webp" alt="林泓丞" width="146" height="146" loading="lazy" decoding="async"><span class="no">9 號</span></button><button class="name" type="button" data-k="d09" aria-haspopup="dialog">林泓丞</button><span class="hl">台南應用科技大學<br>企業管理系講師</span></div>
+<div class="person has"><button class="av" type="button" data-k="d12" aria-label="看 孫熙閑 的學經歷"><img src="images/d12.webp" alt="孫熙閑" width="146" height="146" loading="lazy" decoding="async"><span class="no">12 號</span></button><button class="name" type="button" data-k="d12" aria-haspopup="dialog">孫熙閑</button><span class="hl">仙笛舞蹈教室<br>負責人</span></div>
+<div class="person has"><button class="av" type="button" data-k="d16" aria-label="看 陳孟珩 的學經歷"><img src="images/d16.webp" alt="陳孟珩" width="146" height="146" loading="lazy" decoding="async"><span class="no">16 號</span></button><button class="name" type="button" data-k="d16" aria-haspopup="dialog">陳孟珩</button><span class="hl">台南應用科技大學<br>兼任講師</span></div>
+<div class="person has"><button class="av" type="button" data-k="d17" aria-label="看 曾智美 的學經歷"><img src="images/d17.webp" alt="曾智美" width="146" height="146" loading="lazy" decoding="async"><span class="no">17 號</span></button><button class="name" type="button" data-k="d17" aria-haspopup="dialog">曾智美</button><span class="hl">能量冥想藝術工坊</span></div>
+<div class="person has"><button class="av" type="button" data-k="d19" aria-label="看 林惠雯 的學經歷"><img src="images/d19.webp" alt="林惠雯" width="146" height="146" loading="lazy" decoding="async"><span class="no">19 號</span></button><button class="name" type="button" data-k="d19" aria-haspopup="dialog">林惠雯</button><span class="hl">樂琴時光<br>主理人</span></div>
+<div class="person has"><button class="av" type="button" data-k="d20" aria-label="看 劉上維 的學經歷"><img src="images/d20.webp" alt="劉上維" width="146" height="146" loading="lazy" decoding="async"><span class="no">20 號</span></button><button class="name" type="button" data-k="d20" aria-haspopup="dialog">劉上維</button><span class="hl">扭來扭去托嬰中心<br>負責人</span></div>
+<div class="person has"><button class="av" type="button" data-k="d22" aria-label="看 陳沛岺 的學經歷"><img src="images/d22.webp" alt="陳沛岺" width="146" height="146" loading="lazy" decoding="async"><span class="no">22 號</span></button><button class="name" type="button" data-k="d22" aria-haspopup="dialog">陳沛岺</button><span class="hl">Dudu粉紅音樂屋<br>主理人</span></div>
 <div class="person"><div class="av"><img src="images/d23-v2.webp" alt="何冠忻" width="146" height="146" loading="lazy" decoding="async"><span class="no">23 號</span></div><span class="name">何冠忻</span></div>
-<div class="person has"><button class="av" type="button" data-k="d25" aria-label="看 邱鈺雯 的學經歷"><img src="images/d25.webp" alt="邱鈺雯" width="146" height="146" loading="lazy" decoding="async"><span class="no">25 號</span></button><button class="name" type="button" data-k="d25" aria-haspopup="dialog">邱鈺雯</button></div>
+<div class="person has"><button class="av" type="button" data-k="d25" aria-label="看 邱鈺雯 的學經歷"><img src="images/d25.webp" alt="邱鈺雯" width="146" height="146" loading="lazy" decoding="async"><span class="no">25 號</span></button><button class="name" type="button" data-k="d25" aria-haspopup="dialog">邱鈺雯</button><span class="hl">宗泰行<br>免洗餐具食品原料</span></div>
     </div>
     <div class="divider" id="supervisors"></div>
     <div class="head">
@@ -511,9 +516,9 @@ footer a:hover{border-color:#F6D99A}
       <p class="count">依選舉公告編號排列</p>
     </div>
     <div class="grid">
-<div class="person has supv"><button class="av" type="button" data-k="s01" aria-label="看 許山本美道子 的學經歷"><img src="images/s01.webp" alt="許山本美道子" width="146" height="146" loading="lazy" decoding="async"><span class="no">監事 1 號</span></button><button class="name" type="button" data-k="s01" aria-haspopup="dialog">許山本美道子</button></div>
-<div class="person has supv"><button class="av" type="button" data-k="s03" aria-label="看 顏妙青 的學經歷"><img src="images/s03.webp" alt="顏妙青" width="146" height="146" loading="lazy" decoding="async"><span class="no">監事 3 號</span></button><button class="name" type="button" data-k="s03" aria-haspopup="dialog">顏妙青</button></div>
-<div class="person has supv"><button class="av" type="button" data-k="s04" aria-label="看 金巧玲 的學經歷"><img src="images/s04.webp" alt="金巧玲" width="146" height="146" loading="lazy" decoding="async"><span class="no">監事 4 號</span></button><button class="name" type="button" data-k="s04" aria-haspopup="dialog">金巧玲</button></div>
+<div class="person has supv"><button class="av" type="button" data-k="s01" aria-label="看 許山本美道子 的學經歷"><img src="images/s01.webp" alt="許山本美道子" width="146" height="146" loading="lazy" decoding="async"><span class="no">監事 1 號</span></button><button class="name" type="button" data-k="s01" aria-haspopup="dialog">許山本美道子</button><span class="hl">台南應用科技大學校友</span></div>
+<div class="person has supv"><button class="av" type="button" data-k="s03" aria-label="看 顏妙青 的學經歷"><img src="images/s03.webp" alt="顏妙青" width="146" height="146" loading="lazy" decoding="async"><span class="no">監事 3 號</span></button><button class="name" type="button" data-k="s03" aria-haspopup="dialog">顏妙青</button><span class="hl">琴芸韻音樂中心教學<br>主理人兼副店長</span></div>
+<div class="person has supv"><button class="av" type="button" data-k="s04" aria-label="看 金巧玲 的學經歷"><img src="images/s04.webp" alt="金巧玲" width="146" height="146" loading="lazy" decoding="async"><span class="no">監事 4 號</span></button><button class="name" type="button" data-k="s04" aria-haspopup="dialog">金巧玲</button><span class="hl">雲康生物科技講師<br>芳療身心靈成長顧問</span></div>
     </div>
   </div>
 </section>
