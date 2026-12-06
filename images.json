@@ -64,5 +64,27 @@
   "prompt": "Seven stylized alumni of different ages, seen from behind and in side view, sitting around a long wooden table in a bright room with large windows at sunrise, chatting warmly; on the table are notebooks, a laptop, cups of tea and a small vase of flowers. Gold morning light fills the room through the windows.\nComposition: Wide view, table across the middle, keep the outer 10% free of important details for a 3:2 crop.\nStyle: Warm hand-painted watercolor illustration with soft gouache texture and visible paper grain, editorial picture-book quality. Palette: deep plum #3B1D4A, violet #7A3A8C, orchid #B565C4, dawn gold #E3A33B, soft gold #F6D99A, ivory paper background #FCF8F3. Gentle early-morning sunrise light, hopeful and calm mood, rounded soft shapes, thin plum ink outlines, generous negative space.\nRestrictions: People, if any, are simplified stylized figures seen from behind or in side view with no detailed facial features; no real or identifiable person. No school logo, no flags. No text, no letters, no numbers, no labels, no watermark, no logo.",
   "caption": "校友們圍著長桌交流，晨光灑在每個人身上",
   "alt": "校友們圍著長桌交流，晨光灑在每個人身上"
+ },
+ {
+  "id": "IMG-008",
+  "file": "images/img-008-v1.webp",
+  "section": "六個承諾｜05 讓經驗跨世代傳承",
+  "type": "概念",
+  "ratio": "1024x1024（顯示裁成 16:9，主體置中）",
+  "ref": "無",
+  "prompt": "A warm sunrise-lit living room corner with a round wooden table. On the table stand a vintage desk microphone with a pop filter, a pair of headphones, a small retro radio and an open notebook. Around the table sit three stylized figures of different generations seen from behind and in side view — a silver-haired elder, a middle-aged adult and a teenager — leaning in to share one conversation. Soft gold sound-wave ribbons flow from the microphone and radio and gently wrap around all three, connecting them.\nComposition: Eye-level front view, microphone at the center, figures left and right within the middle horizontal band (between 30% and 75% of the height), empty ivory space at the top and bottom.\nStyle: Warm hand-painted watercolor illustration with soft gouache texture and visible paper grain, editorial picture-book quality. Palette: deep plum #3B1D4A, violet #7A3A8C, orchid #B565C4, dawn gold #E3A33B, soft gold #F6D99A, ivory paper background #FCF8F3. Gentle early-morning sunrise light, hopeful and calm mood, rounded soft shapes, thin plum ink outlines, generous negative space.\nRestrictions: People, if any, are simplified stylized figures seen from behind or in side view with no detailed facial features; no real or identifiable person. No school logo, no flags. No text, no letters, no numbers, no labels, no watermark, no logo.",
+  "caption": "三代校友圍著麥克風與收音機對話，金色聲波把大家連在一起",
+  "alt": "從書本裡長出的新芽，象徵母校培育人才"
+ },
+ {
+  "id": "IMG-009",
+  "file": "images/img-009-v1.webp",
+  "section": "六個承諾｜06 讓學習成為日常",
+  "type": "概念",
+  "ratio": "1024x1024（顯示裁成 16:9，主體置中）",
+  "ref": "無",
+  "prompt": "A cozy study corner at sunrise: an open book on a round table with a small golden sprout growing from its pages, a stack of three more books beside it, a laptop showing a video-call circle of small round avatars, and a cup of tea. Behind the table, a bright window shows a soft gold sun and a faint silhouette of a university building. A few gold sparkles and a thin gold line connect the book, the laptop and the window, suggesting learning together online and offline.\nComposition: Front view, table at the center, objects within the middle horizontal band (between 30% and 75% of the height), empty ivory space at the top and bottom.\nStyle: Warm hand-painted watercolor illustration with soft gouache texture and visible paper grain, editorial picture-book quality. Palette: deep plum #3B1D4A, violet #7A3A8C, orchid #B565C4, dawn gold #E3A33B, soft gold #F6D99A, ivory paper background #FCF8F3. Gentle early-morning sunrise light, hopeful and calm mood, rounded soft shapes, thin plum ink outlines, generous negative space.\nRestrictions: People, if any, are simplified stylized figures seen from behind or in side view with no detailed facial features; no real or identifiable person. No school logo, no flags. No text, no letters, no numbers, no labels, no watermark, no logo.",
+  "caption": "書頁上長出金色新芽，線上線下一起讀書學習",
+  "alt": "從書本裡長出的新芽，象徵母校培育人才"
  }
 ]
